@@ -74,7 +74,29 @@ flutter run
 
 ## 📸 Screenshots
 
-*(Add your app screenshots here to showcase the UI)*
+Screenshots
+
+
+
+![Home Screen](screens/Simulator Screenshot - iPhone 15 Pro Max - 2025-08-19 at 11.41.48.png)
+
+Booking Screen
+
+![Booking Screen](screens/Simulator Screenshot - iPhone 15 Pro Max - 2025-08-19 at 11.42.10.png)
+
+Profile Screen
+
+![Profile Screen](screens/Simulator Screenshot - iPhone 15 Pro Max - 2025-08-19 at 11.42.35.png)
+
+Search Screen
+
+![Search Screen](screens/Simulator Screenshot - iPhone 15 Pro Max - 2025-08-19 at 11.42.55.png)
+
+Screen Recordings
+
+Booking Process Demo
+
+![Booking Process](screens/SimulatorScreenRecording-iPhone15ProMax-2025-08-19at11.08.51-ezgif.com-video-to-gif-converter (1).gif)
 
 ---
 
