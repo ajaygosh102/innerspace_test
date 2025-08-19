@@ -72,31 +72,33 @@ flutter run
 
 ---
 
-## 📸 Screenshots
 
-Screenshots
+## 📸 Screenshots & Screen Recordings
 
+### Screenshots
 
+### Home Screen
 
-![Home Screen](screens/Simulator Screenshot - iPhone 15 Pro Max - 2025-08-19 at 11.41.48.png)
+!\[Home Screen]\(screens/Simulator Screenshot - iPhone 15 Pro Max - 2025-08-19 at 11.41.48.png)
 
-Booking Screen
+### Booking Screen
 
-![Booking Screen](screens/Simulator Screenshot - iPhone 15 Pro Max - 2025-08-19 at 11.42.10.png)
+!\[Booking Screen]\(screens/Simulator Screenshot - iPhone 15 Pro Max - 2025-08-19 at 11.42.10.png)
 
-Profile Screen
+### Profile Screen
 
-![Profile Screen](screens/Simulator Screenshot - iPhone 15 Pro Max - 2025-08-19 at 11.42.35.png)
+!\[Profile Screen]\(screens/Simulator Screenshot - iPhone 15 Pro Max - 2025-08-19 at 11.42.35.png)
 
-Search Screen
+### Search Screen
 
-![Search Screen](screens/Simulator Screenshot - iPhone 15 Pro Max - 2025-08-19 at 11.42.55.png)
+!\[Search Screen]\(screens/Simulator Screenshot - iPhone 15 Pro Max - 2025-08-19 at 11.42.55.png)
 
-Screen Recordings
+### Screen Recordings
 
-Booking Process Demo
+### Booking Process Demo
 
-![Booking Process](screens/SimulatorScreenRecording-iPhone15ProMax-2025-08-19at11.08.51-ezgif.com-video-to-gif-converter (1).gif)
+!\[Booking Process]\(screens/SimulatorScreenRecording-iPhone15ProMax-2025-08-19at11.08.51-ezgif.com-video-to-gif-converter (1).gif)
+
 
 ---
 
