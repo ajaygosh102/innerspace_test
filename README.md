@@ -1,20 +1,89 @@
-<<<<<<< HEAD
-# innerspace_test
-=======
-# app
+# Innerspace Coworking Space Booking App
 
-A new Flutter project.
+A Flutter-based mobile application for browsing and booking coworking spaces. This project demonstrates clean architecture, state management with Riverpod, and responsive UI for Android, iOS, and Web.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
 
-A few resources to get you started if this is your first Flutter project:
+* **Coworking Space Listings:** Browse spaces with name, location, rating, reviews, and images.
+* **Search & Filter:** Search spaces by name or location; filter by ratings or availability.
+* **Booking System:** Book workspaces and track reservations.
+* **Workspace Details:** View detailed info including description and images.
+* **Custom UI Components:** Cards, chips, carousels, and buttons designed for reusability.
+* **Responsive Layout:** Works on Android, iOS, and Web.
+* **State Management:** Uses Riverpod for scalable and reactive state handling.
+* **Navigation Service:** Centralized navigation with support for route replacement and popping.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
->>>>>>> 64496d5 (init)
+## 🛠 Setup Instructions
+
+1. **Clone the repository:**
+
+```bash
+git clone https://github.com/ajaygosh102/innerspace_test.git
+cd innerspace_test
+```
+
+2. **Install dependencies:**
+
+```bash
+flutter pub get
+```
+
+3. **Run the application:**
+
+* **Android:**
+
+```bash
+flutter run
+```
+
+* **iOS (macOS only):**
+
+```bash
+flutter run
+```
+
+
+---
+
+## 🏗 Architecture Decisions
+
+* **State Management:** Riverpod for testable, and maintainable state management.
+* **Navigation:** Centralized `NavigationService` to handle routing across the app.
+* **UI Design:** Modular widgets for easy reusability and cleaner code.
+* **Folder Structure:**
+
+    * `lib/` – Core app code
+    * `assets/` – Images and static resources
+    * `test/` – Unit and widget tests
+    * `android/` & `ios/` – Platform-specific configurations
+
+---
+
+## ⏱ Time Spent
+
+* **Planning & Architecture:** 
+* **UI & Widget Development:** 4 hours
+* **State Management & Navigation:** 1 hours
+* **Total:** 5 hours
+
+---
+
+## 📸 Screenshots
+
+*(Add your app screenshots here to showcase the UI)*
+
+---
+
+## ⚡ Technologies Used
+
+* Flutter
+* Dart
+* Riverpod (State Management)
+*  Android Studio (Development IDE)
+
+---
+
